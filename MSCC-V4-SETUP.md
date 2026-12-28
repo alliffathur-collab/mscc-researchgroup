@@ -57,6 +57,10 @@ Stage any separate CODEOWNERS changes if created. Open a pull request into main.
 - For a professor-authorized Google Scholar CSV: `py -3 scripts/import_scholar_csv.py path/to/export.csv` (dry run); add `--apply` to update the imported list in the current branch, then review and submit a PR. Imported records feed the shared index after publishing. Do not scrape Scholar.
 - Undo a published mistake by reverting the merged pull request in GitHub and reviewing the revert. GitHub Pages redeploys it.
 
+## Search and social previews
+
+The homepage metadata and structured data are maintained in `_mscc/template.html`. The builder reuses these for public research, people and publication pages, with a page-specific title and canonical URL. Social previews and favicon files are in `assets/brand/` and are copied into the published site during the build. After changing them, rebuild and run `py -3 -m unittest discover -s tests`. Search engines and social platforms may cache earlier previews until they recrawl the site.
+
 ## 7. What was tested and what remains
 
 Local build and headless Chromium preview passed the 8/23 gallery visibility, gallery lightbox (actual new photographs), 13 alumni and 10 current profiles, search, counter totals, reduced motion, local preview editor and responsive widths 320/390/1440. Original image URLs and filenames are preserved but old images are not present in this overlay. Browser tests used unavailable-network behavior for external services. CMS OAuth, CDN, real GitHub permissions, scheduled API calls and live GitHub Pages deployment must be verified after configuration. The supplied build is intentionally separate from your current root homepage. No live repository modifications were made.
