@@ -1,0 +1,30 @@
+name: MSCC V4 weekly publication review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 1' # Monday, 08:23 Saudi time; schedules can be delayed
+permissions:
+  contents: read
+concurrency:
+  group: mscc-publication-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Discover publication candidates
+        env:
+          CROSSREF_MAILTO: ${{ vars.CROSSREF_MAILTO }}
+        run: python scripts/discover_v4_publications.py --output review/publication-candidates.json
+      - name: Summarize review
+        run: cat review/publication-candidates.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mscc-publication-candidates
+          path: review/
+          retention-days: 30

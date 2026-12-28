@@ -1,0 +1,283 @@
+{
+  "publications": [
+    {
+      "title": "Catalytic Performance of La@ Mg12O12 as a Single Atom Catalyst toward Nitrogen Reduction Reaction for Ammonia Generation",
+      "authors": "N Kosar, T Mahmood, AA Al-Saadi",
+      "journal": "Journal of Molecular Graphics and Modelling, 109399 (2026)",
+      "keywords": "dft catalysis nitrogen",
+      "year": 2026,
+      "id": "paper-67a0f85380dd2d",
+      "doi": "10.1016/j.jmgm.2026.109399",
+      "source": "https://pure.kfupm.edu.sa/en/publications/catalytic-performance-of-lamgsub12subosub12sub-as-a-single-atom-c/",
+      "insight_title": "Can single-atom catalysts guide ammonia synthesis?",
+      "insight": "This computational study examines lanthanum supported on a magnesium oxide nanocage as a candidate catalyst for nitrogen reduction. It explores an atomic-scale route to understanding catalytic selectivity; experimental performance is not established by this study.",
+      "topics": [
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "In-silico design of metal-ion batteries: Unleashing the potential of conductive polymer functionalized boron nitride nanosheets",
+      "authors": "S Mohammed, I Abdulazeez, AA Al-Saadi",
+      "journal": "Journal of Energy Storage 152, 120877 (2026)",
+      "keywords": "materials battery catalysis",
+      "year": 2026,
+      "id": "paper-76f64ff3b328cc",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Structure–Property Relationships in Boron–Carbon–Nitride Nanocages: Heteroatom Patterning and Symmetry Effects on Nonlinear Optical Response and Hydrogen Adsorption",
+      "authors": "NA Fathurrahman, AA Al-Saadi",
+      "journal": "Arabian Journal for Science and Engineering, 1-14 (2026)",
+      "keywords": "dft computational materials hydrogen",
+      "year": 2026,
+      "id": "paper-30fb55fa095652",
+      "doi": "10.1007/s13369-026-11255-5",
+      "source": "https://pure.kfupm.edu.sa/en/publications/structureproperty-relationships-in-boroncarbonnitride-nanocages-h/",
+      "insight_title": "Can atomic arrangement influence hydrogen adsorption?",
+      "insight": "This DFT study compares boron–carbon–nitride nanocage architectures to connect heteroatom arrangement and symmetry with optical response and hydrogen adsorption. It supports material design at the molecular level, not a claim of industrial storage performance.",
+      "topics": [
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Microfluidics in Separation Science: Fabrication, Applications and Intelligent Systems",
+      "authors": "LE Anggraini, MN Younis, MA Abdalmwla, GG Alharbi, K El Yanboui, et al.",
+      "journal": "Journal of Chromatography A, 466852 (2026)",
+      "keywords": "separation microfluidics",
+      "year": 2026,
+      "id": "paper-df7947f0570c67",
+      "doi": "",
+      "source": "",
+      "topics": []
+    },
+    {
+      "title": "Hydrogen bonding in hydroxyurea: A Raman and density functional theory study",
+      "authors": "LE Anggraini, NA Fathurrahman, A Alatawi, AA Al-Saadi",
+      "journal": "Journal of Molecular Structure, 145719 (2026)",
+      "keywords": "raman dft spectroscopy",
+      "year": 2026,
+      "id": "paper-772c8f6a976358",
+      "doi": "10.1016/j.molstruc.2026.145719",
+      "source": "https://pure.kfupm.edu.sa/en/publications/hydrogen-bonding-in-hydroxyurea-a-raman-and-density-functional-th/",
+      "insight_title": "What can Raman spectra reveal about hydrogen bonding?",
+      "insight": "The work combines Raman spectroscopy and DFT to examine hydroxyurea, including how hydrogen bonding and solvent interactions affect molecular stability and vibrational properties. It illustrates how experimental spectra and theory can complement each other.",
+      "topics": [
+        "spectroscopy",
+        "computation"
+      ]
+    },
+    {
+      "title": "First-principles insights into CO2 reduction and competing HER on transition metal-loaded Zr12O12 nanocages",
+      "authors": "S Hussain, AA Al-Saadi",
+      "journal": "Surfaces and Interfaces, 108598 (2026)",
+      "keywords": "dft catalysis co2",
+      "year": 2026,
+      "id": "paper-54c72e862b42bb",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Spectroscopic investigation of the solvated MAPbI3 transition to perovskite crystals: A temperature-dependent Raman study",
+      "authors": "Abdul Zeeshan Khan, Muhammad Shafi, Tarek. A. Kandiel, Abdulaziz A. Al-Saadi",
+      "journal": "Physical Chemistry Chemical Physics, Accepted (2026)",
+      "keywords": "raman sers spectroscopy",
+      "year": 2026,
+      "id": "paper-78772e07c4a9bb",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "spectroscopy"
+      ]
+    },
+    {
+      "title": "Theoretical insights into transition metal-doped borozene clusters: Structural features, physicochemical and hydrogen evolution reaction properties",
+      "authors": "Emmanuel Emmanuel, Sajjad Hussain, Abdulaziz A. Al-Saadi",
+      "journal": "Micro and Nanostructures, 209 (2026) 208458",
+      "keywords": "dft computational hydrogen",
+      "year": 2026,
+      "id": "paper-e8c2bbc1c1203b",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation"
+      ]
+    },
+    {
+      "title": "Two-dimensional transition metal-based MOFs for catalytic CO2 reduction and water splitting reactions: Recent insights from first principles calculations",
+      "authors": "S Hussain, AK Bello, S Mohammed, NA Fathurrahman, AA Al-Saadi",
+      "journal": "Materials Today Sustainability 31, 101136 (2025)",
+      "keywords": "dft catalysis co2 materials",
+      "year": 2025,
+      "id": "paper-398c0c432d2716",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Silver nanoparticles-embedded zinc oxide microbars as SERS-active substrates",
+      "authors": "MK Hossain, AA Al-Saadi, F Khan",
+      "journal": "Optics & Laser Technology 189, 113062 (2025)",
+      "keywords": "sers spectroscopy",
+      "year": 2025,
+      "id": "paper-cb030fbe35ffb9",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "spectroscopy"
+      ]
+    },
+    {
+      "title": "Halogen-modulated tautomerism towards reversable tunable photoswitching in N-(3, 5-di-tert-butylsalicylidene)-4-halobenzenes: Insights from DFT and TD-DFT",
+      "authors": "AK Bello, NA Fathurrahman, AMP Peedikakkal, AA Al-Saadi",
+      "journal": "Journal of Photochemistry and Photobiology A: Chemistry, 116735 (2025)",
+      "keywords": "dft computational",
+      "year": 2025,
+      "id": "paper-d1d39ffa252c51",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation"
+      ]
+    },
+    {
+      "title": "Optimizing cold-flow properties and oxidation stability of B40 biodiesel blend with turpentine oil and ethanol: Experimental and quantum chemical approach",
+      "authors": "AKF Achmad, NA Fathurrahman, ES Kunarti, CS Wibowo, M Khalil, AA Al-Saadi",
+      "journal": "Fuel 381, 133258 (2025)",
+      "keywords": "dft computational",
+      "year": 2025,
+      "id": "paper-b3a5761b9fa7a1",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation"
+      ]
+    },
+    {
+      "title": "CO₂ Reduction to C1 products on metal-free carbon nitride–modified HRG photocatalysts: Insights from first-principles calculations",
+      "authors": "Abdulraheem K. Bello, Abdulaziz A. Al-Saadi",
+      "journal": "Inorganic Chemistry Communications, 181 (2025) 115253",
+      "keywords": "dft catalysis co2",
+      "year": 2025,
+      "id": "paper-d06efa99c12656",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Tailoring the synthesis of V0.25(Zr1.75)C MXene for sensitive SERS quantification of ciprofloxacin antibiotics: Spectroscopic and DFT investigation",
+      "authors": "Nasurullah Mahar, Areej H. Al-Mebti, Sajjad Hussain, Abdulaziz A. Al-Saadi",
+      "journal": "Journal of Materials Chemistry B, 13 (2025) 6843",
+      "keywords": "sers spectroscopy dft",
+      "year": 2025,
+      "id": "paper-f964f234c9302a",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "spectroscopy",
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Silver-modified titanium-based MXene as a promising SERS substrate for the characterization of cytotoxic agent cyclophosphamide: Experimental and DFT study",
+      "authors": "Shehu Mohammed, Abdulaziz A. Al-Saadi",
+      "journal": "Spectrochimica Acta Part A, 336 (2025) 126055",
+      "keywords": "sers spectroscopy dft",
+      "year": 2025,
+      "id": "paper-43d313fa9634df",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "spectroscopy",
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "SERS activity of silver nanoparticles and silver-modified graphitic carbon nitride sheets towards ciprofloxacin drug",
+      "authors": "Abdulraheem K. Bello, Mohammad T. Abdullahi, Muhammad N. Tahir, Abdulaziz A. Al-Saadi",
+      "journal": "Spectrochimica Acta Part A, 326 (2025) 125237",
+      "keywords": "sers spectroscopy",
+      "year": 2025,
+      "id": "paper-21d1275529c431",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "spectroscopy"
+      ]
+    },
+    {
+      "title": "The role of hydrogen bonding in the conformational stability of 2-methoxyresorcinol: Insights from theoretical calculations, SERS spectroscopy, and solvent effect",
+      "authors": "Nur Allif Fathurrahman, Maria A. Alhaboudal, Shehu Mohammed, Abdulraheem K. Bello, Abdulaziz A. Al-Saadi",
+      "journal": "Journal of Molecular Liquids, 414 (2024) 126201",
+      "keywords": "sers raman dft",
+      "year": 2024,
+      "id": "paper-18471a2d0671a2",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "spectroscopy",
+        "computation"
+      ]
+    },
+    {
+      "title": "Anodic voltage performance of conducting polymer-functionalized boron nitride nanosheets: A DFT assessment",
+      "authors": "Chidera C. Nnadiekwe, Hasnain Sajid, Ismail Abdulazeez, Abdulaziz A. Al-Saadi",
+      "journal": "Physical Chemistry Chemical Physics, 26 (2024) 13955",
+      "keywords": "dft",
+      "year": 2024,
+      "id": "paper-56bbce43a9434c",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation"
+      ]
+    },
+    {
+      "title": "Alkali metal ion-doped heptazine-based g-C3N4 quantum dots for efficient adsorption of methyl blue: A DFT perspective",
+      "authors": "Chidera C. Nnadiekwe, Umar Mustapha, Ismail Abdulazeez, Khalid Alhooshani, Abdulaziz A. Al-Saadi",
+      "journal": "Surfaces and Interfaces, 38 (2023) 102852",
+      "keywords": "dft",
+      "year": 2023,
+      "id": "paper-35e0f070d5023f",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "computation",
+        "materials"
+      ]
+    },
+    {
+      "title": "Silver-loaded silica/H-ZSM-5 nanocomposite as a sensitive SERS substrate for the detection of sulfur-containing compounds in diesel fuel",
+      "authors": "Sathiyamoorthy Murugesan, Muhammad Haroon, Tawfik A. Saleh, Abdulaziz A. Al-Saadi",
+      "journal": "Fuel, 333 (2023) 126298",
+      "keywords": "sers spectroscopy",
+      "year": 2023,
+      "id": "paper-a940db4e8f4566",
+      "doi": "",
+      "source": "",
+      "topics": [
+        "spectroscopy"
+      ]
+    }
+  ],
+  "imported": [],
+  "removed": []
+}
