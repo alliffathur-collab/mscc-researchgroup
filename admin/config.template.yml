@@ -1,0 +1,618 @@
+backend:
+  name: github
+  repo: OWNER/REPOSITORY
+  branch: main
+  base_url: https://YOUR-OAUTH-PROXY.example
+  auth_endpoint: auth
+publish_mode: editorial_workflow
+media_folder: assets/uploads
+public_folder: /assets/uploads
+site_url: https://www.mscc-researchgroup.com
+display_url: https://www.mscc-researchgroup.com
+collections:
+- name: mscc
+  label: MSCC Content Studio
+  files:
+  - name: home
+    label: 00 / Home & hero
+    file: content/home.json
+    fields:
+    - label: Text · DEPARTMENT OF CHEMISTRY / KFUPM
+      name: home-00
+      widget: string
+      required: false
+    - label: Heading · Molecular Spectroscopy and Computational Chemistry at KFUPM
+      name: home-01
+      widget: string
+      required: false
+    - label: Text · Explore our research ↗
+      name: home-02
+      widget: string
+      required: false
+    - label: Link destination · home-02
+      name: home-02-url
+      widget: string
+      required: false
+    - label: Text · Featured publications ↗
+      name: home-03
+      widget: string
+      required: false
+    - label: Link destination · home-03
+      name: home-03-url
+      widget: string
+      required: false
+    - label: Heading · From molecular insight to materials innovation.
+      name: home-04
+      widget: string
+      required: false
+    - label: Text · Emphasizing the structure-property relationships to bridge theoretical
+      name: home-05
+      widget: text
+      required: false
+    - label: Heading · Theory-Guided Spectroscopy
+      name: home-06
+      widget: string
+      required: false
+    - label: Text · Integrating infrared and Raman spectroscopies with first-principles
+        mo
+      name: home-07
+      widget: text
+      required: false
+    - label: Heading · In-Silico Catalyst Design
+      name: home-08
+      widget: string
+      required: false
+    - label: Text · Linking molecular structures to reactivity to propose higher-performan
+      name: home-09
+      widget: text
+      required: false
+    - label: Heading · Predictive Materials Engineering
+      name: home-10
+      widget: string
+      required: false
+    - label: Text · Molecular design of novel structures and functional properties
+        through
+      name: home-11
+      widget: text
+      required: false
+    - label: Group logo image
+      name: hero-image-0
+      widget: image
+      required: false
+    - label: Group logo alt text
+      name: hero-image-0-alt
+      widget: string
+      required: false
+    - label: Research perspective video (MP4, 16:9)
+      name: hero-video
+      widget: file
+      required: true
+      hint: Use a web-optimized muted MP4. The four captions rotate independently.
+    - label: Research video poster
+      name: hero-video-poster
+      widget: image
+      required: false
+  - name: about
+    label: 01 / About & research pillars
+    file: content/about.json
+    fields:
+    - label: Heading · Advancing Chemistry Through Molecular Insight
+      name: about-00
+      widget: string
+      required: false
+    - label: Text · We aim to deepen the understanding of molecular structure, reactivity,
+      name: about-01
+      widget: text
+      required: false
+    - label: Text · View Publications
+      name: about-02
+      widget: string
+      required: false
+    - label: Link destination · about-02
+      name: about-02-url
+      widget: string
+      required: false
+    - label: Text · Meet Our Team
+      name: about-03
+      widget: string
+      required: false
+    - label: Link destination · about-03
+      name: about-03-url
+      widget: string
+      required: false
+    - label: Heading · Three interconnected research pillars
+      name: about-04
+      widget: string
+      required: false
+    - label: Heading · Molecular Spectroscopy
+      name: about-05
+      widget: string
+      required: false
+    - label: Text · Probing molecular fingerprints, surface interactions, and ultra-sensit
+      name: about-06
+      widget: text
+      required: false
+    - label: Heading · Computational Chemistry
+      name: about-07
+      widget: string
+      required: false
+    - label: Text · Using quantum chemical calculations to understand stability, reactivit
+      name: about-08
+      widget: text
+      required: false
+    - label: Heading · In-silico Materials Design
+      name: about-09
+      widget: string
+      required: false
+    - label: Text · Designing functional materials for catalysis, hydrogen storage,
+        and en
+      name: about-10
+      widget: string
+      required: false
+  - name: research
+    label: 02 / Research
+    file: content/research.json
+    fields:
+    - label: Heading · Understanding chemistry. Designing materials.
+      name: research-00
+      widget: string
+      required: false
+    - label: Text · Our approach connects molecular understanding, functional materials
+        an
+      name: research-01
+      widget: text
+      required: false
+    - label: Heading · Our Research Philosophy
+      name: research-02
+      widget: string
+      required: false
+    - label: Text · Led by Prof. Abdulaziz A. Al-Saadi, MSCC integrates computational
+        chem
+      name: research-03
+      widget: text
+      required: false
+    - label: Heading · Computational Catalysis
+      name: research-04
+      widget: string
+      required: false
+    - label: Text · We use electronic-structure methods to investigate reaction mechanisms
+      name: research-05
+      widget: text
+      required: false
+    - label: Text · Gaussian
+      name: research-06
+      widget: string
+      required: false
+    - label: Text · VASP
+      name: research-07
+      widget: string
+      required: false
+    - label: Text · CASTEP
+      name: research-08
+      widget: string
+      required: false
+    - label: Text · D-Mol3
+      name: research-09
+      widget: string
+      required: false
+    - label: Text · Quantum ESPRESSO
+      name: research-10
+      widget: string
+      required: false
+    - label: Text · Within computational catalysis, our group employs electronic-structure
+      name: research-11
+      widget: text
+      required: false
+    - label: Text · Computational catalysis studies range from metal-based to metal-free
+        s
+      name: research-12
+      widget: text
+      required: false
+    - label: Heading · Energy Applications
+      name: research-13
+      widget: string
+      required: false
+    - label: Text · We design functional materials for energy storage and related
+        applicat
+      name: research-14
+      widget: text
+      required: false
+    - label: Text · Metal-ion batteries
+      name: research-15
+      widget: string
+      required: false
+    - label: Text · Hydrogen storage
+      name: research-16
+      widget: string
+      required: false
+    - label: Text · Corrosion inhibitors
+      name: research-17
+      widget: string
+      required: false
+    - label: Text · A major research direction involves in-silico materials design
+        for ene
+      name: research-18
+      widget: text
+      required: false
+    - label: Heading · Theory-Spectroscopy Integration
+      name: research-19
+      widget: string
+      required: false
+    - label: Text · We combine vibrational spectroscopy with theory to understand
+        molecula
+      name: research-20
+      widget: text
+      required: false
+    - label: Text · IR
+      name: research-21
+      widget: string
+      required: false
+    - label: Text · Raman
+      name: research-22
+      widget: string
+      required: false
+    - label: Text · SERS
+      name: research-23
+      widget: string
+      required: false
+    - label: Text · EC-SERS
+      name: research-24
+      widget: string
+      required: false
+    - label: Text · The integration between theory and spectroscopy represents a core
+        rese
+      name: research-25
+      widget: text
+      required: false
+  - name: research-intelligence
+    label: 03 / Research Intelligence
+    file: content/research-intelligence.json
+    fields:
+    - label: Heading · Discover the connections behind our research.
+      name: research-intelligence-00
+      widget: string
+      required: false
+    - label: Text · Explore the ideas, methods and materials linking our published
+        work.
+      name: research-intelligence-01
+      widget: string
+      required: false
+    - label: Text · Research Pulse
+      name: research-intelligence-02
+      widget: string
+      required: false
+    - label: Text · Research Atlas
+      name: research-intelligence-03
+      widget: string
+      required: false
+    - label: Text · Ask MSCC
+      name: research-intelligence-04
+      widget: string
+      required: false
+    - label: Text · Research Insights
+      name: research-intelligence-05
+      widget: string
+      required: false
+    - label: Heading · Science that is visible. Knowledge that is connected.
+      name: intelligence-dialog-0
+      widget: string
+      required: false
+    - label: Text · A shared research index connects publications, scientific concepts
+        and
+      name: intelligence-dialog-1
+      widget: text
+      required: false
+    - label: Heading · Research Pulse
+      name: intelligence-dialog-2
+      widget: string
+      required: false
+    - label: Heading · Research Atlas
+      name: intelligence-dialog-3
+      widget: string
+      required: false
+    - label: Heading · Ask MSCC
+      name: intelligence-dialog-4
+      widget: string
+      required: false
+    - label: Heading · Research Insights
+      name: intelligence-dialog-5
+      widget: string
+      required: false
+  - name: publications
+    label: 04 / Publication section
+    file: content/publications.json
+    fields:
+    - label: Heading · Science, shared through research.
+      name: publications-00
+      widget: string
+      required: false
+    - label: Text · Browse the group’s featured research publications by topic or
+        search b
+      name: publications-01
+      widget: text
+      required: false
+  - name: people
+    label: 05 / People section
+    file: content/people.json
+    fields:
+    - label: Heading · Different perspectives. A shared curiosity.
+      name: people-00
+      widget: string
+      required: false
+    - label: Text · Meet the researchers and alumni behind the group’s scientific
+        work.
+      name: people-01
+      widget: string
+      required: false
+  - name: media
+    label: 06 / Gallery section
+    file: content/media.json
+    fields:
+    - label: Heading · Life beyond the laboratory.
+      name: media-00
+      widget: string
+      required: false
+    - label: Text · A collection of moments from our research community, meetings
+        and scie
+      name: media-01
+      widget: string
+      required: false
+    - label: Heading · Latest highlights
+      name: media-07
+      widget: string
+      required: false
+    - label: Heading · 01 / Team meetings
+      name: media-02
+      widget: string
+      required: false
+    - label: Heading · 02 / Awards & recognition
+      name: media-03
+      widget: string
+      required: false
+    - label: Heading · 03 / Research posters
+      name: media-04
+      widget: string
+      required: false
+    - label: Heading · 04 / Research seminars
+      name: media-05
+      widget: string
+      required: false
+    - label: Heading · 05 / International conferences
+      name: media-06
+      widget: string
+      required: false
+  - name: contact
+    label: 07 / Contact
+    file: content/contact.json
+    fields:
+    - label: Heading · Connect with MSCC.
+      name: contact-00
+      widget: string
+      required: false
+    - label: Text · We welcome research discussions, student inquiries and opportunities
+        f
+      name: contact-01
+      widget: text
+      required: false
+    - label: Heading · Get in touch
+      name: contact-02
+      widget: string
+      required: false
+    - label: Text · For collaboration, student inquiries, and research discussions.
+      name: contact-03
+      widget: string
+      required: false
+    - label: Text · Location
+      name: contact-04
+      widget: string
+      required: false
+    - label: Text · Building 4, Room 230, KFUPM, Dhahran, Saudi Arabia
+      name: contact-05
+      widget: string
+      required: false
+    - label: Text · Office Tel
+      name: contact-06
+      widget: string
+      required: false
+    - label: Text · 3565
+      name: contact-07
+      widget: string
+      required: false
+    - label: Text · Email
+      name: contact-08
+      widget: string
+      required: false
+    - label: Text · asaadi@kfupm.edu.sa
+      name: contact-10
+      widget: string
+      required: false
+    - label: Link destination · contact-10
+      name: contact-10-url
+      widget: string
+      required: false
+    - label: Text · ORCID
+      name: contact-11
+      widget: string
+      required: false
+    - label: Text · 0000-0001-7007-357X
+      name: contact-13
+      widget: string
+      required: false
+    - label: Link destination · contact-13
+      name: contact-13-url
+      widget: string
+      required: false
+    - label: Text · Scopus ID
+      name: contact-14
+      widget: string
+      required: false
+    - label: Text · 35581546800
+      name: contact-16
+      widget: string
+      required: false
+    - label: Link destination · contact-16
+      name: contact-16-url
+      widget: string
+      required: false
+    - label: Heading · Quick links
+      name: contact-17
+      widget: string
+      required: false
+    - label: Text · Connect with our research and institution.
+      name: contact-18
+      widget: string
+      required: false
+  - name: footer
+    label: Footer
+    file: content/footer.json
+    fields:
+    - label: Text · Website crafted by Nur Allif Fathurrahman & Listya Eka Anggraini
+      name: footer-00
+      widget: string
+      required: false
+  - name: bibliography
+    label: Publication records & Scholar imports
+    file: content/bibliography.json
+    fields:
+    - label: Featured publications
+      name: publications
+      widget: list
+      fields: &id001
+      - label: Stable ID (leave existing value; optional for new)
+        name: id
+        widget: string
+        required: false
+      - label: Paper title
+        name: title
+        widget: string
+      - label: Authors
+        name: authors
+        widget: text
+      - label: Journal / citation
+        name: journal
+        widget: text
+      - label: Publication year
+        name: year
+        widget: number
+        value_type: int
+        required: false
+      - label: DOI (without URL)
+        name: doi
+        widget: string
+        required: false
+      - label: Research keywords
+        name: keywords
+        widget: text
+        required: false
+      - label: Publication date (YYYY-MM-DD)
+        name: date
+        widget: string
+        required: false
+      - label: Source URL
+        name: source
+        widget: string
+        required: false
+      - label: Reviewed insight headline
+        name: insight_title
+        widget: string
+        required: false
+      - label: Reviewed scientific insight
+        name: insight
+        widget: text
+        required: false
+      - label: Topic identifiers
+        name: topics
+        widget: list
+        required: false
+      required: false
+      collapsed: true
+    - label: Verified Scholar bibliography
+      name: imported
+      widget: list
+      fields: *id001
+      required: false
+      collapsed: true
+    - label: Excluded DOI or normalized title
+      name: removed
+      widget: list
+      required: false
+  - name: profiles
+    label: Researcher and alumni records
+    file: content/profiles.json
+    fields:
+    - label: People
+      name: people
+      widget: list
+      fields:
+      - label: Stable ID (optional for new)
+        name: id
+        widget: string
+        required: false
+      - label: Name
+        name: name
+        widget: string
+      - label: Role or degree
+        name: role
+        widget: string
+      - label: Category
+        name: category
+        widget: select
+        options:
+        - label: Principal investigator
+          value: pi
+        - label: Postdoctoral fellow
+          value: postdoc
+        - label: Graduate student
+          value: grad
+        - label: Alumni
+          value: alumni
+      - label: Research topic
+        name: topic
+        widget: text
+        required: false
+      - label: Comma-separated keywords
+        name: tags
+        widget: text
+        required: false
+      - label: Portrait
+        name: photo
+        widget: image
+        required: false
+      - label: Professional links
+        name: links
+        widget: list
+        fields:
+        - label: Link label
+          name: label
+          widget: string
+        - label: URL
+          name: href
+          widget: string
+        required: false
+        collapsed: true
+      required: false
+      collapsed: true
+  - name: gallery
+    label: Photo library
+    file: content/gallery.json
+    fields:
+    - label: Photographs
+      name: photos
+      widget: list
+      fields:
+      - label: Collection
+        name: collection
+        widget: number
+        value_type: int
+        min: 1
+        max: 6
+        hint: 1 latest highlights; 2 team meetings; 3 awards; 4 posters; 5 seminars;
+          6 conferences
+      - label: Caption and date
+        name: caption
+        widget: text
+      - label: Photo
+        name: src
+        widget: image
+      required: false
+      collapsed: true

@@ -1,0 +1,20 @@
+{
+  "home-00": "DEPARTMENT OF CHEMISTRY / KFUPM",
+  "home-01": "Molecular Spectroscopy and Computational Chemistry at KFUPM",
+  "home-02": "Explore our research ↗",
+  "home-02-url": "#research",
+  "home-03": "Featured publications ↗",
+  "home-03-url": "#publications",
+  "home-04": "From molecular insight to materials innovation.",
+  "home-05": "Emphasizing the structure-property relationships to bridge theoretical knowledge with experimental insights.",
+  "home-06": "Theory-Guided Spectroscopy",
+  "home-07": "Integrating infrared and Raman spectroscopies with first-principles modeling to interpret molecular behavior and establish ultralow detection protocols.",
+  "home-08": "In-Silico Catalyst Design",
+  "home-09": "Linking molecular structures to reactivity to propose higher-performance catalysts for sustainable energy applications.",
+  "home-10": "Predictive Materials Engineering",
+  "home-11": "Molecular design of novel structures and functional properties through DFT methods to accelerate next-generation energy and sensing technologies.",
+  "hero-image-0": "assets/image/Logo-mscc-6.jpg",
+  "hero-image-0-alt": "MSCC Research Group Logo",
+  "hero-video": "assets/hero/mscc-research-perspective.mp4",
+  "hero-video-poster": "assets/hero/hero-video-poster.webp"
+}

@@ -1,0 +1,408 @@
+{
+  "people": [
+    {
+      "name": "Prof. Abdulaziz A. Al-Saadi",
+      "role": "Professor",
+      "topic": "",
+      "tags": "Molecular Spectroscopy, Computational Chemistry, In-silico Materials Design, Energy & Catalysis",
+      "category": "pi",
+      "photo": "assets/image/abdulaziz%20alsaadi.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=i7j6cTQAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/abdulaziz-al-saadi-656461176/"
+        }
+      ],
+      "id": "profile-f520cb39b7d251"
+    },
+    {
+      "name": "Dr. Sajjad Hussain",
+      "role": "Postdoctoral Fellow",
+      "topic": "First-principles and hybrid DFT, catalytic materials for CO₂ reduction and water splitting",
+      "tags": "Catalysis, DFT, CO₂ Reduction, Water Splitting",
+      "category": "postdoc",
+      "photo": "assets/image/Sajjad.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=N-DSaOgAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/dr-sajjad-hussain-288457243/"
+        }
+      ],
+      "id": "profile-0202e096395bd1"
+    },
+    {
+      "name": "Dr. Muhammad Shafi",
+      "role": "Postdoctoral Fellow",
+      "topic": "Surface-Enhanced Raman Spectroscopy (SERS), biosensing and chemical sensing, pesticide residue detection",
+      "tags": "SERS, Biosensing, Spectroscopy",
+      "category": "postdoc",
+      "photo": "assets/image/Shafi.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.co.in/citations?user=Y-H-iUgAAAAJ&hl=en"
+        }
+      ],
+      "id": "profile-f568b6a27b61ff"
+    },
+    {
+      "name": "Dr. Naveen Kosar",
+      "role": "Postdoctoral Fellow",
+      "topic": "Catalysis, sensing, benchmark study of computational methods, non-linear optical materials, secondary batteries, molecular dynamics, docking",
+      "tags": "Catalysis, Sensing, DFT, Batteries",
+      "category": "postdoc",
+      "photo": "assets/image/female-hijab.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com.pk/citations?user=IoswKgQAAAAJ&hl=en"
+        }
+      ],
+      "id": "profile-896de0444fbdf0"
+    },
+    {
+      "name": "Nur Allif Fathurrahman",
+      "role": "PhD Student",
+      "topic": "Molecular engineering of Boron-Carbon-Nitride (BCN) nanocages for hydrogen storage and CO₂ hydrogenation",
+      "tags": "Fuel Technology, Advanced Biofuels, Computational Chemistry, Machine Learning",
+      "category": "grad",
+      "photo": "assets/image/nur_allif.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=4-goeZoAAAAJ&hl=id"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nurallif"
+        }
+      ],
+      "id": "profile-04d0fe605137d5"
+    },
+    {
+      "name": "Listya Eka Anggraini",
+      "role": "PhD Student",
+      "topic": "Defect engineering as a strategy for enhancing BC₂N nanostructure performance in CO₂ reduction and hydrogen storage: a computational study",
+      "tags": "Computational Chemistry, Hydrogen and CO₂ Technologies, Electrochemical Sensors",
+      "category": "grad",
+      "photo": "assets/image/Listya.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=3EEiAe4AAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/listya-eka-anggraini/"
+        }
+      ],
+      "id": "profile-0ab0a921c7f327"
+    },
+    {
+      "name": "Shehu Mohammed",
+      "role": "PhD Student",
+      "topic": "Computational simulation of advanced energy storage materials, catalytic CO₂ reduction, functional materials for green hydrogen",
+      "tags": "Energy Storage, CO₂ Reduction, Hydrogen",
+      "category": "grad",
+      "photo": "assets/image/Shehu.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=9LpxgHIAAAAJ&hl=en&oi=ao"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/mohammed-shehu-123409205"
+        }
+      ],
+      "id": "profile-040ed1c2bb6956"
+    },
+    {
+      "name": "Abdulraheem Kehinde Bello",
+      "role": "PhD Student",
+      "topic": "Spectroscopy, CO₂ reduction, water splitting, machine learning, computational chemistry",
+      "tags": "Spectroscopy, CO₂ Reduction, Machine Learning, DFT",
+      "category": "grad",
+      "photo": "assets/image/male-placeholder.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=2vk6ZqUAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/abdulraheem-bello-450939225/"
+        }
+      ],
+      "id": "profile-36e12b46fde85b"
+    },
+    {
+      "name": "Reem Alharbi",
+      "role": "MS Student",
+      "topic": "The role of first-row transition metal-doped calcium oxide nanocages in converting nitrogen to ammonia: A theoretical perspective",
+      "tags": "Computational Chemistry, Ammonia Dehydrogenation",
+      "category": "grad",
+      "photo": "assets/image/female-hijab.jpg",
+      "links": [],
+      "id": "profile-6fee9b1fc12cf1"
+    },
+    {
+      "name": "Abduljalal Adam Muhammad",
+      "role": "MS Student",
+      "topic": "Research topic to be updated",
+      "tags": "Computational Chemistry",
+      "category": "grad",
+      "photo": "assets/image/Abduljalal.jpg",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAESbwHEIkXXfDSsJrccguFWSvhkraZzyAEmkt2WQ43SQbPGIwIKKcq-gvcjIuNQlFTtf_ePZGFFhq11L-ZFofnxYbmFnsi2F0wRza--fCcDAvJFVFlzjuWILs4ZLJbs0hdH1ef_QLGBrRPTxBZWcDaF0w"
+        }
+      ],
+      "id": "profile-e8e6fe355f15ee"
+    },
+    {
+      "name": "Muhammad Halliru",
+      "role": "(MSc., 2026)",
+      "topic": "DFT study of single atom functionalized COF-1N for efficient conversion of CO₂ to C1 products",
+      "tags": "Computational Chemistry",
+      "category": "alumni",
+      "photo": "assets/image/Halliru.jpeg",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/muhammad-halliru-umar-20714127a"
+        }
+      ],
+      "id": "profile-5f2ae61a5d417a"
+    },
+    {
+      "name": "Atheer S Alatawi",
+      "role": "(Ph.D., 2026)",
+      "topic": "Nanostructured single-layer vs. multi-layer SERS-based substrates for ultra-low concentration detection of bio-active molecules",
+      "tags": "Raman Spectroscopy",
+      "category": "alumni",
+      "photo": "assets/image/female-hijab.jpg",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?hl=ar&authuser=1&user=fujkSxcAAAAJ"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/atheer-sa-a25788256?trk=contact-info"
+        }
+      ],
+      "id": "profile-61f52a423b0f09"
+    },
+    {
+      "name": "Montassar T. Bouzidi",
+      "role": "(MSc., 2025)",
+      "topic": "Single vs. dual-atom transition metal-decorated B12N12 nanocages for hydrogen evolution reactions: A DFT-assisted machine learning study",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=rOI--zUAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/montassar-t-bouzidi/"
+        }
+      ],
+      "id": "profile-cfb7cf7dffa6e0"
+    },
+    {
+      "name": "Maria Abdulkarim AlHaboudal",
+      "role": "(MSc., 2025)",
+      "topic": "Bifunctional C3N5 photocatalysts: Site- and dopant-dependence study for hydrogen and oxygen evolution reactions",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAEScwHEIkXXNttx-qN0u2fQMOCQQPiPaESln_inr8o_ox67GxdiLu4vpq231WjxWHn6uHmPG5MeMpiRRDvdctwYdp9xaDrM5oGClnpMVTJOYYRdcvgerlaFplQej43Ssm3DSTjceu_ctORMRjp27KGScHcIAPc"
+        }
+      ],
+      "id": "profile-51e297e3863e52"
+    },
+    {
+      "name": "Emmanuel Emmanuel",
+      "role": "(MSc., 2025)",
+      "topic": "Metallo-borozenes as novel single atom catalysts for water splitting reactions: A first-principles study",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=9H_xyUYAAAAJ&hl=en"
+        }
+      ],
+      "id": "profile-f6aa890910a07e"
+    },
+    {
+      "name": "Mohammed Shehu",
+      "role": "(MSc., 2025)",
+      "topic": "Exploring the potential of conducting polymer-functionalized boron-based 2D nanosheets to design a new generation of metal-ion batteries: A first principle study",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=9LpxgHIAAAAJ&hl=en&oi=ao"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/mohammed-shehu-123409205"
+        }
+      ],
+      "id": "profile-803f4fcfcd9b01"
+    },
+    {
+      "name": "Abdulraheem K. Bello",
+      "role": "(MSc., 2024)",
+      "topic": "Carbon nitride modified highly reduced graphene as a potential photocatalyst for CO₂ reduction: A first-principle study",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=2vk6ZqUAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/abdulraheem-bello-450939225/"
+        }
+      ],
+      "id": "profile-cee141c20b998c"
+    },
+    {
+      "name": "Nasrullah Mahar",
+      "role": "(Ph.D., 2024)",
+      "topic": "Synthesis and characterization of MXene-based conductive surfaces for electro-spectro applications",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=qb0R6JQAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAESdgHEIkXX6rvhq8NdFuhVuHFbVf4vt7nqrwa0xavuv70xw87lknAS7SdK15KOlDjKRfcb-wstZyzqA1DCZs9yVR8qnIBi4CmFStAbCT87zweuGTLau_2uDDdhatTfCUHeBqfkjDZRvtbl99xWTsVRrGjpZc8W5Gk"
+        }
+      ],
+      "id": "profile-27473530f09837"
+    },
+    {
+      "name": "Muhammad Haroon",
+      "role": "(Ph.D., 2022)",
+      "topic": "Electrochemical surface enhanced Raman scattering (EC-SERS) methods for characterization of selected therapeutic drugs: Spectroscopic and DFT study",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=UnPfXpEAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAEScQHEIkXXB7Eh1vxc45SQAXKZ9eTlqXzHljrgBMU2vH6a2euweLpgskB4BoYOsZnmqGBDtrfH4Cd6h16L_STusSFpXu9AZFJVyGycAu7LKH5dO3AMfpLuvKEo5gFpur0V9tsyC7q9okAUXwP8cOgeRcCU"
+        }
+      ],
+      "id": "profile-a1047c45e9c9c7"
+    },
+    {
+      "name": "Ismail Abdulazeez",
+      "role": "(Ph.D. - Co-supervised, 2019)",
+      "topic": "Corrosion inhibition of steel by selected imidazole series: Spectroscopic, electrochemical and mechanistic studies",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=yCaulfYAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAESeAHEIkXXwc17RaxNYepYYyvMyLH8LBQHBwE2sZL879P0FVagdKVxVx1dVRGDvSLbK2nypPXuxPJ-9Hb8Gd3XNPN0N_KacHbOY7VhSGEYuW0gAsjUzEkFgU59sb4sN__bL7CeNmIxNsFbSQLugr_jcYgPilg-lja2OA"
+        }
+      ],
+      "id": "profile-caeae7f4089ccd"
+    },
+    {
+      "name": "Abdulmujeeb Onawole",
+      "role": "(MSc., 2017)",
+      "topic": "Quantum chemical and spectroscopic studies of clotrimazole and resorcinol",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=P-1Xo6IAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAESYgHEIkXX9NAnDGf5cfZGRwC4H__i8itNRrBVVQ9L3S0BItqAWh0IT2mrREPk9DjzqtL4PKF93NDyJFLjlNEfSBrCcVKMpTJdaZ68qJI9F6mytYU4ShpQgYwX-qx9JbXAXQE3"
+        }
+      ],
+      "id": "profile-70aa8a570c3861"
+    },
+    {
+      "name": "Saheed Abiodun Popoola",
+      "role": "(Ph.D., 2016)",
+      "topic": "Experimental and computational studies on the structure-reactivity relationship of some rhodium- and iridium-based complexes and their catalytic activity in hydrogen transfer reactions",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=YiuRWnUAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAEScQHEIkXXPDlCoLsYkf0dZBr0FTnyKH_ZpjUfSi52cWDaNie2z33HOJNOu0DenlxKQnvZjUz78AfbsPdxSw7JmIlOj52-WxPq0UnkoedQM-N9hjCuLfNfaqbrFAf-hbnK1Nnl5LXmYjEVdFaRKzQ5vRLE"
+        }
+      ],
+      "id": "profile-01bce336ae59b1"
+    },
+    {
+      "name": "Kabiru Haruna",
+      "role": "(MSc., 2015)",
+      "topic": "Conformational and spectroscopic properties of halo-substituted anilines: Experimental and computational study",
+      "tags": "",
+      "category": "alumni",
+      "photo": "",
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?user=0l2hUOIAAAAJ&hl=en"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://www.google.com/goto?url=CAEScAHEIkXXHMbL0pg_u9cONaOF36GcD8CbS0FTF0hyLFCrMOCzdXEeZkC5mDPLiZofSdya1etTJvrJ6VEcDiAenRS6BYOWMdbffUJ0QtZCJGXgQbw74lCL02Q22s9xWrw-QZlRRrwmNvwiDY0SwtA2cq4"
+        }
+      ],
+      "id": "profile-e1acacc8f366b6"
+    }
+  ]
+}

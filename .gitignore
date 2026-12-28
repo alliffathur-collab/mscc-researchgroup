@@ -1,3 +1,9 @@
 # Large image files
 *.tif
 assets/image/KFUPM_.tif
+# MSCC V4 generated files
+_site/
+__pycache__/
+*.pyc
+.env
+.venv/
