@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build reviewed JSON into public HTML. Does not modify source content or assets."""
 from pathlib import Path
+from copy import deepcopy
 import argparse, hashlib, html, json, re, shutil
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
@@ -128,6 +129,18 @@ def rebuild(s):
     para=tag(s,'p');t.append(para);para.append(tag(s,'a',None,l['label']+' ↗',href=link(l['href'])))
  return d
 
+def page_head(s,path,title,css):
+ head=BeautifulSoup('<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/></head>','html.parser')
+ for node in s.head.select('title, meta[name="description"], meta[property^="og:"], meta[name^="twitter:"], link[rel="canonical"], link[rel="icon"], link[rel="apple-touch-icon"], script[type="application/ld+json"]'):
+  head.head.append(deepcopy(node))
+ page_title=title+' | MSCC Research Group';url=DOMAIN+path
+ head.title.string=page_title
+ for selector in ['meta[property="og:title"]','meta[name="twitter:title"]']:head.select_one(selector)['content']=page_title
+ head.select_one('meta[property="og:url"]')['content']=url
+ head.select_one('link[rel="canonical"]')['href']=url
+ style=head.new_tag('style');style.string=css;head.head.append(style)
+ return str(head.head)
+
 def render(out):
  s=BeautifulSoup((ROOT/'_mscc/template.html').read_text(encoding='utf-8'),'html.parser');d=rebuild(s)
  out.mkdir(parents=True,exist_ok=True)
@@ -138,7 +151,7 @@ def render(out):
   for a in body.select('a[href]'):
    h=a['href'];a['href']='/'+h[2:] if h.startswith('./') else '/'+h if h.startswith(('research/','people/','publications/')) else h
   for im in body.select('img[src]'):im['src']=abs_asset(im['src'])
-  dest=out/path/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(f'<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | MSCC</title><link rel="canonical" href="{DOMAIN+path}"><style>{css}</style></head><body>{body}</body></html>',encoding='utf-8')
+  dest=out/path/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(f'<!doctype html><html lang="en" data-theme="dark">{page_head(s,path,title,css)}<body>{body}</body></html>',encoding='utf-8')
   t.decompose()
  # public pages link to the authenticated CMS, not the preview password gate.
  s.select_one('#admin-open').name='a';s.select_one('#admin-open')['href']='admin/';s.select_one('#admin-open').attrs.pop('type',None);s.select_one('#admin-open').string='Member workspace ↗'
@@ -156,7 +169,7 @@ def render(out):
  (out/'index.html').write_text(str(s),encoding='utf-8')
  pub=out/'publications';pub.mkdir(exist_ok=True)
  rows=''.join(f'<article class="ri-card"><h2>{esc(p["title"])}</h2><p>{esc(p.get("authors"))}</p><p>{esc(p.get("journal"))}</p>'+ (f'<a href="https://doi.org/{esc(p["doi"])}">DOI ↗</a>' if p.get('doi') else '')+'</article>' for p in d['publications'])
- (pub/'index.html').write_text(f'<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Featured publications | MSCC</title><link rel="canonical" href="{DOMAIN}publications/"><style>{css}</style></head><body><div class="ri-wrap"><header class="ri-header"><a href="/">MSCC / KFUPM</a><a href="/#publications">Interactive catalogue ↗</a></header><main><h1>Featured publications</h1><p>Reviewed website records. The homepage also offers an automatically retrieved Crossref author index.</p><div class="ri-catalog">{rows}</div></main></div></body></html>',encoding='utf-8')
+ (pub/'index.html').write_text(f'<!doctype html><html lang="en" data-theme="dark">{page_head(s,"publications/","Featured publications",css)}<body><div class="ri-wrap"><header class="ri-header"><a href="/">MSCC / KFUPM</a><a href="/#publications">Interactive catalogue ↗</a></header><main><h1>Featured publications</h1><p>Reviewed website records. The homepage also offers an automatically retrieved Crossref author index.</p><div class="ri-catalog">{rows}</div></main></div></body></html>',encoding='utf-8')
  paths=['','research/','research/molecular-spectroscopy/','research/computational-chemistry/','research/materials-design/','people/','people/principal-investigator/','publications/']
  (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+DOMAIN+p+'</loc></url>' for p in paths)+'</urlset>',encoding='utf-8')
  (out/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: '+DOMAIN+'sitemap.xml\n',encoding='utf-8')
